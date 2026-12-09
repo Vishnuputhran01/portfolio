@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishnuputhran R — Backend Engineer | Payments &amp; Fraud Prevention</title>
+    <meta
+      name="description"
+      content="Portfolio of Vishnuputhran R, a 3rd-year B.E. CSE student building secure backend systems, payment rails, and fraud-prevention engines in Java and Node.js."
+    />
+    <meta
+      name="keywords"
+      content="Vishnuputhran R, Backend Engineer, Java Developer, Node.js, Payments, Fraud Prevention, Cybersecurity, Portfolio, Chennai"
+    />
+    <meta name="author" content="Vishnuputhran R" />
+    <meta name="theme-color" content="#050811" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vishnuputhran R — Backend Engineer | Payments &amp; Fraud Prevention" />
+    <meta
+      property="og:description"
+      content="Building secure, auditable backend systems for payments, authentication, and fraud prevention in Java and Node.js."
+    />
+    <meta property="og:image" content="/og-image.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vishnuputhran R — Backend Engineer" />
+    <meta
+      name="twitter:description"
+      content="3rd-year CSE student engineering resilient backend services, authentication platforms, and fraud-detection pipelines."
+    />
+    <meta name="twitter:image" content="/og-image.svg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('vr-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#050811] dark:text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1554 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+/F2 16 Tf
+(VISHNUPUTHRAN R) Tj
+T*
+/F1 10.5 Tf
+(Backend Engineer | Payments & Fraud Prevention) Tj
+T*
+(Chennai, India | vishnuputhranr7@gmail.com | github.com/Vishnuputhran01) Tj
+T*
+(LinkedIn: linkedin.com/in/vishnuputhran-r) Tj
+T*
+( ) Tj
+T*
+(EDUCATION) Tj
+T*
+(Sathyabama Institute of Science and Technology, Chennai \(Expected Jul 2028\)) Tj
+T*
+(B.E. Computer Science & Engineering - CGPA: 7.99 / 10 \(3rd Year\)) Tj
+T*
+( ) Tj
+T*
+(SKILLS) Tj
+T*
+(Languages: Java \(Core Java, OOP, Collections, Exception Handling\), JavaScript) Tj
+T*
+(Backend & APIs: Node.js, Express.js, REST APIs, JDBC, Multithreading, Concurrency) Tj
+T*
+(Databases: MySQL, MongoDB, Query Optimization, Audit Logging) Tj
+T*
+(Security: JWT, OTP/MFA, bcrypt, Rate Limiting, Fraud & Anomaly Detection) Tj
+T*
+(Tools: Git, IntelliJ IDEA, VS Code, MySQL Workbench) Tj
+T*
+( ) Tj
+T*
+(PROJECTS) Tj
+T*
+(1. CipherStack \(Mar 2025\) - Node.js, Express.js, MongoDB, JWT, Twilio API, bcrypt) Tj
+T*
+(   JWT access/refresh tokens, Email+WhatsApp OTP MFA, rate limiting, admin session dashboard.) Tj
+T*
+(2. SecureBank \(Apr 2026\) - Java, JDBC, MySQL) Tj
+T*
+(   Digital banking ledger, rule-based fraud detection, Admin/Customer RBAC.) Tj
+T*
+(3. TaskFlow \(Jul 2026\) - Java, Multithreading, MySQL) Tj
+T*
+(   Custom priority queue, synchronized worker threads, 4-state MySQL audit log.) Tj
+T*
+( ) Tj
+T*
+(ACHIEVEMENTS & CERTIFICATIONS) Tj
+T*
+(- 2nd Prize, SIMATS Engineering Hackathon \(40+ teams\)) Tj
+T*
+(- NPTEL \(IIT\) Java Certification - Elite + Silver Badge) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001856 00000 n 
+0000001926 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2001
+%%EOF

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="55%" stop-color="#0a0f1e" />
+      <stop offset="100%" stop-color="#0d1329" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#22d3ee" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <circle cx="960" cy="140" r="240" fill="#8b5cf6" fill-opacity="0.14" />
+  <circle cx="200" cy="520" r="220" fill="#22d3ee" fill-opacity="0.12" />
+
+  <rect x="80" y="80" width="1040" height="470" rx="24" fill="#0b1224" fill-opacity="0.82" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2" />
+
+  <rect x="130" y="135" width="76" height="76" rx="16" fill="#050811" stroke="url(#accent)" stroke-width="2.5" />
+  <path d="M146 159L156 187L166 159" stroke="url(#accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M172 187V159H182C186 159 188.5 161.5 188.5 165.5C188.5 169 186 171.5 182.5 172.2L189 187" stroke="#f8fafc" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="130" y="290" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="700">Vishnuputhran R</text>
+  <text x="130" y="348" fill="#22d3ee" font-family="monospace" font-size="28" font-weight="600">Backend Engineer // Payments &amp; Fraud Prevention</text>
+  <text x="130" y="410" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="24">Java • Node.js • MySQL • MongoDB • Authentication &amp; Audit Systems</text>
+
+  <rect x="130" y="458" width="240" height="42" rx="10" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.4" />
+  <text x="152" y="485" fill="#67e8f9" font-family="monospace" font-size="18">STATUS: OPEN_TO_INTERNSHIPS</text>
+</svg>
